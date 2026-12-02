@@ -18,39 +18,51 @@
 
   <main>
     <form action="#" method="POST">
-      <fieldset>
-        <legend>แบบฟอร์มติดต่อ</legend>
+  <fieldset>
+    <legend>แบบฟอร์มติดต่อ</legend>
 
-        <label for="name">ชื่อ</label>
-        <input type="text" id="name" name="name" required />
+    <div class="form-row">
+      <label for="name">ชื่อ</label>
+      <input type="text" id="name" name="name" required />
+    </div>
 
-        <label for="email">อีเมล</label>
-        <input type="email" id="email" name="email" required />
+    <div class="form-row">
+      <label for="email">อีเมล</label>
+      <input type="email" id="email" name="email" required />
+    </div>
 
-        <label for="topic">หัวข้อ</label>
-        <select id="topic" name="topic">
-          <option value="question">สอบถามทั่วไป</option>
-          <option value="complaint">แจ้งปัญหา</option>
-        </select>
+    <div class="form-row">
+      <label for="topic">หัวข้อ</label>
+      <select id="topic" name="topic">
+        <option value="question">สอบถามทั่วไป</option>
+        <option value="complaint">แจ้งปัญหา</option>
+      </select>
+    </div>
 
-        <label for="phone">เบอร์โทรศัพท์</label>
-        <input
-          type="tel"
-          id="phone"
-          name="phone"
-          placeholder="0812345678"
-          pattern="0[0-9]{9}"
-          maxlength="10"
-          required
-        />
+    <div class="form-row">
+      <label for="phone">เบอร์โทรศัพท์</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="0812345678"
+        pattern="0[0-9]{9}"
+        maxlength="10"
+        required
+      />
+    </div>
 
-        <label for="message">ข้อความ</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-      </fieldset>
+    <div class="form-row">
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
 
+    <div class="form-actions">
       <button type="submit">ส่งข้อความ</button>
       <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">&times;</button>
-    </form>
+    </div>
+  </fieldset>
+</form>
   </main>
 
   <footer>
