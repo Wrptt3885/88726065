@@ -89,3 +89,25 @@ body {
   font-size: 16px;
   font-weight: 500;
 }
+
+/* ปรับระยะและสีให้อ่านง่ายขึ้น โดยคง layout เดิม */
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #263746;
+}
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.page > header, .page > main, .page > footer {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+.page > nav { border-radius: 8px; }
+.page > footer { text-align: center; }
+.page > footer p { margin: 0; }
+.card { height: 100%; }
+.btn-contact { cursor: pointer; }
