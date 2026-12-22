@@ -1,3 +1,4 @@
+/* รวม padding และ border ในขนาดของทุกกล่อง */
 * {
   box-sizing: border-box;
 }
@@ -12,6 +13,7 @@ body {
   text-align: center;
 }
 
+/* เมนูใช้ Flexbox จัดลิงก์ */
 .menu {
   display: flex;
   gap: 24px;
@@ -31,6 +33,7 @@ body {
 }
 
 
+/* เริ่มจาก layout คอลัมน์เดียวสำหรับมือถือ */
 .page {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -42,12 +45,14 @@ body {
 .page > nav { grid-area: sidebar; flex-direction: column; justify-content: flex-start; }
 .page > main { grid-area: content; min-width: 0; }
 .page > footer { grid-area: footer; }
+/* หน้าจอกว้างตั้งแต่ 768px แสดง sidebar ด้านซ้าย */
 @media (min-width: 768px) {
   .page {
     grid-template-columns: 220px minmax(0, 1fr);
     grid-template-areas: "header header" "sidebar content" "footer footer";
   }
 }
+/* transition สำหรับเมาส์และการใช้งานด้วยคีย์บอร์ด */
 .btn-custom {
   background-color: #2c3e50;
   color: white;
@@ -60,6 +65,7 @@ body {
   background-color: #34495e;
   transform: translateY(-2px);
 }
+/* ตัวอย่าง animation หมุนต่อเนื่อง */
 .spinner {
   width: 32px;
   height: 32px;
@@ -73,6 +79,7 @@ body {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+/* ลดการเคลื่อนไหวตามการตั้งค่าของผู้ใช้ */
 @media (prefers-reduced-motion: reduce) {
   .spinner { animation: none; }
   .btn-custom { transition: none; }
